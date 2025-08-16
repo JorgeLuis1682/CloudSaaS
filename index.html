@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cloud Computing and SaaS Services</title>
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">CloudSaaS</a>
+      <ul class="nav-links">
+        <li><a class="active" href="#intro">Home</a></li>
+        <li><a href="#making">Our page</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="header cloud-section" id="intro">
+    <div class="overlay"></div>
+    <h1>Cloud Computing and SaaS Services</h1>
+    <p class="subtitle">Technologies that shape the digital future</p>
+    <button id="scrollDownBtn" class="scroll-btn">↓</button>
+  </header>
+
+  <main class="container">
+    <section class="intro white-bg">
+      <h2>What is Cloud Computing?</h2>
+      <p>
+        Cloud computing allows access to computing resources (servers, storage, databases, networks, software) through the internet, offering flexibility, scalability, and cost savings.
+      </p>
+      <button class="read-more">Read More</button>
+      <div class="hidden-content">
+        <p>In simpler terms, cloud computing uses a network (usually the internet) to connect users to a cloud platform where they request and access rented computing services. A central server controls all communication between devices and client servers to facilitate data sharing. Security and privacy features are common components to protect this information.</p>
+      </div>
+    </section>
+
+    <section class="saas white-bg" id="saas">
+      <div class="section-header">
+        <h2>SaaS Services (Software as a Service)</h2>
+      </div>
+      <p>
+        SaaS is a software distribution model where applications are hosted in the cloud and accessed via browser, eliminating the need for local installation and enabling constant updates.
+      </p>
+      <ul>
+        <li>Access from anywhere</li>
+        <li>Pay-as-you-go or subscription</li>
+        <li>Automatic updates</li>
+        <li>Real-time collaboration</li>
+      </ul>
+    </section>
+
+    <section class="benefits white-bg" id="benefits">
+      <div class="section-header">
+        <h2>Benefits of Using Cloud Computing and SaaS</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Scalability</h3>
+          <p>Adjust your resources based on demand without large upfront investments.</p>
+        </article>
+        <article class="card">
+          <h3>Cost Reduction</h3>
+          <p>Pay only for what you use, without the need for physical infrastructure.</p>
+        </article>
+        <article class="card">
+          <h3>Global Access</h3>
+          <p>Connect teams and users from anywhere in the world.</p>
+        </article>
+        <article class="card">
+          <h3>Security</h3>
+          <p>Leading providers ensure data protection and backup.</p>
+        </article>
+      </div>
+    </section>
+
+  <section class="cloud-models white-bg">
+    <h2>Cloud Service Models</h2>
+    <p>Understand the different layers of cloud computing services:</p>
+  
+    <div class="model-cards">
+      <div class="model-card iaas">
+        <h4><i>📦</i> IaaS (Infrastructure)</h4>
+        <p>Provides virtualized computing resources over the internet. Examples: AWS EC2, Azure Virtual Machines, Google Compute Engine.</p>
+      </div>
+    
+    <div class="model-card paas">
+      <h4><i>🛠️</i> PaaS (Platform)</h4>
+      <p>Provides platforms allowing customers to develop, run, and manage applications. Examples: Heroku, Google App Engine, AWS Elastic Beanstalk.</p>
+    </div>
+    
+    <div class="model-card saas">
+      <h4><i>💻</i> SaaS (Software)</h4>
+      <p>Delivers software applications over the internet on a subscription basis. Examples: Google Workspace, Salesforce, Microsoft 365.</p>
+    </div>
+  </div>
+</section>
+
+<section class="providers-section white-bg">
+  <h2>Leading Cloud Providers</h2>
+  <p>The major players in the cloud computing market:</p>
+  
+  <div class="provider-logos">
+    <img src="assets/img/aws.svg" alt="AWS" class="provider-logo">
+    <img src="assets/img/azure.svg" alt="Microsoft Azure" class="provider-logo">
+    <img src="assets/img/gcp.svg" alt="Google Cloud" class="provider-logo">
+    <img src="assets/img/ibm.svg" alt="IBM Cloud" class="provider-logo">
+    <img src="assets/img/oracle.svg" alt="Oracle Cloud" class="provider-logo">
+  </div>
+</section>
+
+<section class="stats-section">
+  <h2 style="color: white; border-color: #ffdd57;">Cloud Computing by the Numbers</h2>
+  
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-number">94%</div>
+      <div class="stat-label">of enterprises use cloud services</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">482B$</div>
+      <div class="stat-label">cloud market value by 2025</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">60%</div>
+      <div class="stat-label">of corporate data stored in cloud</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">50%</div>
+      <div class="stat-label">faster deployment with cloud</div>
+    </div>
+  </div>
+</section>
+
+<section class="use-cases white-bg">
+  <h2>Common Use Cases</h2>
+  
+  <div class="case-tabs">
+    <button class="case-tab active" data-tab="business">Business</button>
+    <button class="case-tab" data-tab="development">Development</button>
+    <button class="case-tab" data-tab="storage">Storage</button>
+    <button class="case-tab" data-tab="analytics">Analytics</button>
+  </div>
+  
+  <div class="case-content active" id="business">
+    <h3>Business Applications</h3>
+    <ul>
+      <li>Enterprise resource planning (ERP)</li>
+      <li>Customer relationship management (CRM)</li>
+      <li>Human resource management (HRM)</li>
+      <li>Email and productivity tools</li>
+    </ul>
+  </div>
+  
+  <div class="case-content" id="development">
+    <h3>Development Platforms</h3>
+    <ul>
+      <li>Web application hosting</li>
+      <li>Mobile backend services</li>
+      <li>API management</li>
+      <li>Continuous integration/delivery</li>
+    </ul>
+  </div>
+  
+  <div class="case-content" id="storage">
+    <h3>Data Storage Solutions</h3>
+    <ul>
+      <li>File storage and sharing</li>
+      <li>Database hosting</li>
+      <li>Backup and disaster recovery</li>
+      <li>Data archiving</li>
+    </ul>
+  </div>
+  
+  <div class="case-content" id="analytics">
+    <h3>Big Data Analytics</h3>
+    <ul>
+      <li>Business intelligence</li>
+      <li>Machine learning</li>
+      <li>Data warehousing</li>
+      <li>Real-time processing</li>
+    </ul>
+  </div>
+</section>
+
+<section class="security-features white-bg">
+  <h2>Cloud Security Features</h2>
+  
+  <div class="security-grid">
+    <div class="security-item">
+      <h4><span class="security-icon">🔒</span> Data Encryption</h4>
+      <p>Protection of data at rest and in transit using advanced encryption standards.</p>
+    </div>
+    
+    <div class="security-item">
+      <h4><span class="security-icon">🛡️</span> Identity Management</h4>
+      <p>Multi-factor authentication and role-based access controls.</p>
+    </div>
+    
+    <div class="security-item">
+      <h4><span class="security-icon">📊</span> Compliance</h4>
+      <p>Adherence to industry standards like GDPR, HIPAA, and ISO 27001.</p>
+    </div>
+    
+    <div class="security-item">
+      <h4><span class="security-icon">🔍</span> Monitoring</h4>
+      <p>Real-time security monitoring and threat detection systems.</p>
+    </div>
+  </div>
+</section>
+
+<section class="article-section white-bg" id="article">
+  <div class="section-header">
+    <h2>Featured Article</h2>
+  </div>
+  <article class="featured-article">
+    <h3>PDF Document: Cloud Computing for Sustainability</h3>
+    <p>This article was shared by our first-semester Informatics classmates from IUJO as part of the English I course, with the aim of complementing our webpage and offering a more in-depth perspective on the topic.</p>
+
+    <div class="pdf-viewer">
+      <iframe src="assets/docs/article.pdf" width="100%" height="600px">
+        This browser does not support PDF viewing. You can <a href="assets/docs/article.pdf" target="_blank">download the PDF here</a>.
+      </iframe>
+    </div>
+  </article>
+</section>
+
+    <section class="making white-bg" id="making">
+      <div class="section-header">
+        <h2>Our page</h2>
+      </div>
+      <div class="video-container">
+        <video id="myVideo" controls>
+            <source src="assets\video\presentacion.mp4" type="video/mp4" />
+        </video>
+        
+      </div>
+      <div class="code-explanation">
+        <h3>Development Process</h3>
+        <p>This section explains the technologies used to build this page:</p>
+        <ul class="tech-list">
+          <li>HTML5 for structure</li>
+          <li>CSS3 for styling</li>
+          <li>JavaScript for interactivity</li>
+          <li>Responsive design principles</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer white-bg" id="contact">
+    <p>© 2025 Cloud Computing - SaaS. All rights reserved.</p>
+    <button id="backToTopBtn">↑</button>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
